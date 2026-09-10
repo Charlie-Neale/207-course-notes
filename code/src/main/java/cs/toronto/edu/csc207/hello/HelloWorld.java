@@ -12,3 +12,10 @@ public class HelloWorld {
     System.out.println("Hello, World!");
   }
 }
+
+
+class SugonDeese {
+  public static void main(String[] args) {
+    System.out.println(67);
+  }
+}
